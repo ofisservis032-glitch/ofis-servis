@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="sr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ofis Servis - Kontakt</title>
+<style>
+*{box-sizing:border-box} body{margin:0;min-height:100vh;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;background:#f4f6f8;display:flex;align-items:center;justify-content:center;padding:24px;color:#18212b}
+.card{width:min(430px,100%);background:#fff;border-radius:24px;padding:34px 25px 28px;box-shadow:0 12px 40px rgba(0,0,0,.10);text-align:center}
+.logo{width:76px;height:76px;border-radius:18px;background:#18212b;color:#fff;margin:0 auto 18px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:22px;letter-spacing:-1px}
+h1{margin:0;font-size:28px}.sub{margin:8px 0 28px;color:#69727c;font-size:15px}
+.btn{display:flex;align-items:center;justify-content:center;width:100%;min-height:56px;border:0;border-radius:14px;margin:12px 0;text-decoration:none;font-size:16px;font-weight:700;color:#18212b;background:#eef1f4;cursor:pointer}
+.btn.primary{background:#18212b;color:#fff}.icon{font-size:20px;margin-right:10px}
+.small{margin-top:24px;color:#8a929a;font-size:12px}
+</style>
+</head>
+<body>
+<main class="card">
+<div class="logo">OS</div>
+<h1>OFIS SERVIS</h1>
+<div class="sub">Kontaktirajte nas</div>
+
+<a class="btn primary" href="mailto:ofisservis032@gmail.com">
+<span class="icon">✉</span> Pošaljite e-mail
+</a>
+
+<button class="btn" onclick="copyText('ofisservis032@gmail.com','E-mail je kopiran.')">
+<span class="icon">⧉</span> Kopiraj e-mail
+</button>
+
+<a class="btn" href="viber://chat?number=%2B38166346147">
+<span class="icon">💬</span> Otvori Viber
+</a>
+
+<button class="btn" onclick="copyText('+38166346147','Viber broj je kopiran.')">
+<span class="icon">⧉</span> Kopiraj Viber broj
+</button>
+
+<a class="btn" href="tel:+38166346147">
+<span class="icon">☎</span> Pozovite nas
+</a>
+
+<div id="msg" class="small"></div>
+</main>
+<script>
+function copyText(text,msg){
+ navigator.clipboard.writeText(text).then(()=>document.getElementById('msg').textContent=msg)
+ .catch(()=>{document.getElementById('msg').textContent=text})
+}
+</script>
+</body>
+</html>
